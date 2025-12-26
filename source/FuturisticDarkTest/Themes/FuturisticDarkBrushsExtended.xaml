@@ -1,0 +1,101 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"			
+					xmlns:MLib_reskeys="clr-namespace:MLib.Themes;assembly=MLib">
+
+	<!-- Futuristic Dark Theme - Enhanced with Gradients and Effects -->
+	
+	<!-- Corner Radius Resources -->
+	<CornerRadius x:Key="WindowCornerRadius">8</CornerRadius>
+	<CornerRadius x:Key="ButtonCornerRadius">6</CornerRadius>
+	<CornerRadius x:Key="PanelCornerRadius">4</CornerRadius>
+	<CornerRadius x:Key="TabCornerRadius">6,6,0,0</CornerRadius>
+	<CornerRadius x:Key="StatusBarCornerRadius">0,0,8,8</CornerRadius>
+	
+	<!-- Gradient Brushes -->
+	
+	<!-- Header Background - Dark gradient with blue tint -->
+	<LinearGradientBrush x:Key="HeaderBackground" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#18181B" Offset="0"/>
+		<GradientStop Color="#1E1E24" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- Status Bar - Purple to Pink gradient -->
+	<LinearGradientBrush x:Key="StatusBarBackground" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#FF512F" Offset="0"/>
+		<GradientStop Color="#DD2476" Offset="0.5"/>
+		<GradientStop Color="#9D50BB" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- Window Border - Neon cyan glow gradient -->
+	<LinearGradientBrush x:Key="WindowBorderBrush" StartPoint="0,0" EndPoint="1,1">
+		<GradientStop Color="#FF512F" Offset="0"/>
+		<GradientStop Color="#DD2476" Offset="0.5"/>
+		<GradientStop Color="#FF2E97" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- System Button Gradients -->
+	<LinearGradientBrush x:Key="SystemButtonsMouseOverBackground" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#27272A" Offset="0"/>
+		<GradientStop Color="#3F3F46" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<LinearGradientBrush x:Key="SystemButtonsMousePressedBackground" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#DD2476" Offset="0"/>
+		<GradientStop Color="#9D50BB" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- Close Button Hover - Red gradient -->
+	<LinearGradientBrush x:Key="CloseButtonHoverBackground" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#FF2060" Offset="0"/>
+		<GradientStop Color="#E81850" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- Project Name Background - Gradient with glow -->
+	<LinearGradientBrush x:Key="ProjectNameBackground" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#27272A" Offset="0"/>
+		<GradientStop Color="#3F3F46" Offset="0.5"/>
+		<GradientStop Color="#27272A" Offset="1"/>
+	</LinearGradientBrush>
+	
+	<!-- Solid Color Brushes -->
+	
+	<!-- Icon Colors - Neon Cyan -->
+	<SolidColorBrush x:Key="IconBrush" Color="#FF512F" />
+	<SolidColorBrush x:Key="IconInactiveBrush" Color="#66DD2476" />
+	
+	<!-- Status Bar Foreground -->
+	<SolidColorBrush x:Key="StatusBarForeground" Color="#FFFFFF" />
+	
+	<!-- System Buttons - Neon Accents -->
+	<SolidColorBrush x:Key="SystemButtonsForeground" Color="#FF512F" />
+	<SolidColorBrush x:Key="SystemButtonsInactiveForeground" Color="#4A5568" />
+	<SolidColorBrush x:Key="SystemButtonsMousePressedForeground" Color="#FFFFFF" />
+	
+	<!-- Window Colors -->
+	<SolidColorBrush x:Key="WindowForeground" Color="#E8E8E8" />
+	<SolidColorBrush x:Key="WindowInactiveBorderBrush" Color="#2D3748" />
+	
+	<!-- Toolbar and UI Elements -->
+	<SolidColorBrush x:Key="ToolBarGripper" Color="#4A90E2" />
+	
+	<!-- Project Name Display - Neon Pink accent -->
+	<SolidColorBrush x:Key="ProjectNameForeground" Color="#FF00FF" />
+	<SolidColorBrush x:Key="ProjectNameInactiveForeground" Color="#718096" />
+	
+	<!-- ScrollViewer -->
+	<SolidColorBrush x:Key="ScrollViewerRectBackground" Color="#27272A" />
+	
+	<!-- Glow Effects - for drop shadows -->
+	<Color x:Key="GlowColorCyan">#00FFFF</Color>
+	<Color x:Key="GlowColorPurple">#8B00FF</Color>
+	<Color x:Key="GlowColorPink">#FF00FF</Color>
+	
+	<!-- Drop Shadow for elevated elements -->
+	<DropShadowEffect x:Key="GlowEffectCyan" Color="#00FFFF" BlurRadius="15" ShadowDepth="0" Opacity="0.6"/>
+	<DropShadowEffect x:Key="GlowEffectPurple" Color="#8B00FF" BlurRadius="15" ShadowDepth="0" Opacity="0.6"/>
+	<DropShadowEffect x:Key="SoftShadow" Color="Black" BlurRadius="20" ShadowDepth="0" Opacity="0.5"/>
+	
+	<!-- MLib Overrides -->
+	<SolidColorBrush x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type MLib_reskeys:ResourceKeys}, ResourceId=NormalBackgroundBrushKey}" Color="Transparent" />
+	<SolidColorBrush x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type MLib_reskeys:ResourceKeys}, ResourceId=TopLevelHeaderMenuBackgroundKey}" Color="Transparent" />
+</ResourceDictionary>

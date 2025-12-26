@@ -1,0 +1,148 @@
+<ResourceDictionary
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:PresentationOptions="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+	xmlns:reskeys="clr-namespace:AvalonDock.Themes.FuturisticDark.Themes">
+	<!--  Menu  -->
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=MenuSeparatorBorderBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#3F3F46" />
+
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=SubmenuItemBackgroundKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#18181B" Offset="0" />
+		<GradientStop Color="#1E1E24" Offset="1" />
+	</LinearGradientBrush>
+
+	<!--  Highlighting Top Menu Entry on Mouse over  -->
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=MenuItemHighlightedBackgroundKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#27272A" Offset="0" />
+		<GradientStop Color="#3F3F46" Offset="1" />
+	</LinearGradientBrush>
+
+	<!--  Highlighting all other than Top Menu entry on mouse over  -->
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=SubmenuItemBackgroundHighlightedKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#2B2D31" Offset="0" />
+		<GradientStop Color="#3F3F46" Offset="1" />
+	</LinearGradientBrush>
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=FocusScrollButtonBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#DD2476" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=ScrollButtonBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#E0E0E0" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=CheckMarkBackgroundBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="Transparent" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=CheckMarkBorderBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#FF512F" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=CheckMarkForegroundBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#FF2E97" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=DisabledSubMenuItemBackgroundBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#1E1E24" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=DisabledSubMenuItemBorderBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#3F3F46" />
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=MenuBorderBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#DD2476" />
+
+	<LinearGradientBrush x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys}, ResourceId=MenuBackgroundKey}" PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Offset="0" Color="#18181B" />
+		<GradientStop Offset="1" Color="#1E1E24" />
+	</LinearGradientBrush>
+
+	<!--  Styles the background of the top level item in a menu (Files, Edit, ...)  -->
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=TopLevelHeaderMenuBackgroundKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#1E1E24" Offset="0" />
+		<GradientStop Color="#27272A" Offset="1" />
+	</LinearGradientBrush>
+
+	<!--  Control Keys  -->
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=TextBrushKey}"
+		PresentationOptions:Freeze="True"
+		Color="#E0E0E0" />
+
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=ItemBackgroundSelectedKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#FF512F" Offset="0" />
+		<GradientStop Color="#DD2476" Offset="0.5" />
+		<GradientStop Color="#9D50BB" Offset="1" />
+	</LinearGradientBrush>
+
+	<SolidColorBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=ItemTextDisabledKey}"
+		PresentationOptions:Freeze="True"
+		Color="#606060" />
+
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=NormalBackgroundBrushKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="0,1">
+		<GradientStop Color="#18181B" Offset="0" />
+		<GradientStop Color="#1E1E24" Offset="1" />
+	</LinearGradientBrush>
+
+	<LinearGradientBrush
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=ItemBackgroundHoverKey}"
+		PresentationOptions:Freeze="True" StartPoint="0,0" EndPoint="1,0">
+		<GradientStop Color="#27272A" Offset="0" />
+		<GradientStop Color="#3F3F46" Offset="1" />
+	</LinearGradientBrush>
+
+	<!--  Define Shadow Effect for each menu item with neon glow  -->
+	<DropShadowEffect
+		x:Key="{ComponentResourceKey TypeInTargetAssembly={x:Type reskeys:ResourceKeys},
+								 ResourceId=DropShadowEffectKey}"
+		ShadowDepth="3"
+		BlurRadius="10"
+		Color="#DD2476"
+		Opacity="0.7" />
+
+</ResourceDictionary>
